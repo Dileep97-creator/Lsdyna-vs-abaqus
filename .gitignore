@@ -1,0 +1,11 @@
+__pycache__/
+runs/
+*.odb
+*.dat
+*.msg
+*.sta
+*.lck
+messag
+runs_compact/*/*/*
+!runs_compact/*/*/model.k
+!runs_compact/*/*/model.inp

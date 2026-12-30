@@ -1,0 +1,15 @@
+# Bakulina & Buzyurkin, EPJ Web Conf. 221, 01007 (2019). V0 = 1000 m/s.
+# Checked against Table 1 (page 6) of the PDF.
+model,cells_per_edge,Lk_over_d0
+mat003,50,0.573
+mat003,100,1.356
+mat003,200,1.152
+mat018,50,0.620
+mat018,100,1.011
+mat018,200,1.12
+mat024,50,0.618
+mat024,100,1.105
+mat024,200,1.12
+mat098,50,0.619
+mat098,100,1.10
+mat098,200,1.12
